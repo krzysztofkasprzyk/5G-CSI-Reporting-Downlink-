@@ -1,5 +1,15 @@
-Obliczanie informacji o stanie kanału (CSI) w łączu w dół, takie jak wskaźnik jakości kanału (CQI), wskaźnik macierzy prekodowania (PMI) i wskaźnik rangi (RI) dla scenariuszy MIMO (wielu wejść i wyjść), 
-zgodnie z definicją w TS 38.214 Sekcja 5.2.2, w kanale o opóźnionych odbiciach (TDL). Przykład wspiera obliczanie parametrów CSI dla kodów typu I z jednym panelem, kodów typu I z wieloma panelami, kodów typu II 
-oraz ulepszonych kodów typu II.Ten przykład pokazuje, jak obliczyć parametry informacji o stanie kanału (CSI) w łączu w dół, takie jak wskaźnik jakości kanału (CQI), wskaźnik macierzy prekodowania (PMI) i wskaźnik rangi (RI) 
-dla scenariuszy MIMO (wielu wejść i wyjść), zgodnie z definicją w TS 38.214 Sekcja 5.2.2, w kanale o opóźnionych odbiciach (TDL). Przykład wspiera obliczanie parametrów CSI dla kodów typu I z jednym panelem, kodów typu I z wieloma panelami, 
-kodów typu II oraz ulepszonych kodów typu II.
+# 5G NR · Downlink channel state reporting
+
+How does a receiver describe a MIMO channel to the base station? This MATLAB study explores downlink feedback over a tapped delay line channel using the CSI reporting example for 3GPP TS 38.214 §5.2.2.
+
+| Feedback | What it describes | MATLAB helper |
+| --- | --- | --- |
+| RI | Number of spatial layers | [Rank selection](hRISelect.m) |
+| PMI | Preferred precoding matrix | [Precoder selection](hDLPMISelect.m) |
+| CQI | Channel quality for link adaptation | [Quality selection](hCQISelect.m) |
+
+## Explore the simulation
+
+Open [the live script](NRDownlinkCSIReportingExample.mlx) in MATLAB with 5G Toolbox. Set this folder as the working directory so the helper functions are on the path. Run the sections in order and compare the reported indices when changing the channel configuration.
+
+The [presentation script](Code%20for%20presentation%2027.05.2024.m) includes Polish commentary on the feedback process.
