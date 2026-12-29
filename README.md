@@ -1,6 +1,12 @@
-# 5G NR · Downlink channel state reporting
+# 5G NR · MIMO Channel Feedback
 
 How does a receiver describe a MIMO channel to the base station? This MATLAB study explores downlink feedback over a tapped delay line channel using the CSI reporting example for 3GPP TS 38.214 §5.2.2.
+
+**Technology stack** · MATLAB, 5G Toolbox, Live Editor, MIMO, TDL channel models
+
+## How it works
+
+A receiver needs to tell the base station how many data streams the link can carry and which precoder to use. The example evaluates channel conditions and summarizes those choices as RI, PMI and CQI. Compare two channel settings to see which feedback values change.
 
 | Feedback | What it describes | MATLAB helper |
 | --- | --- | --- |
